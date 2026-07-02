@@ -1,0 +1,15 @@
+{
+  "name": "asuka-desktop-pet",
+  "version": "1.0.0",
+  "description": "Q版明日香桌面精灵 - Desktop Pet Asuka",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --win portable"
+  },
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^33.0.0"
+  }
+}
